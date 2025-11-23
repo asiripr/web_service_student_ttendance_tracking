@@ -9,12 +9,11 @@ import lombok.*;
 @NoArgsConstructor
 @AllArgsConstructor
 public class Attendance {
-
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
     
-    private String studentId;
+    private Long studentId;      // Change from String to Long
     private String date;         // yyyy-MM-dd
     private boolean present;
 }
